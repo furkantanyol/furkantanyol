@@ -10,14 +10,14 @@ React · React Native · TypeScript · Node.js · Swift · AI
 <table>
   <tr>
     <td width="50%" valign="top">
-      <a href="https://www.task-runner.nl"><img src="images/taskrunner.jpg" alt="The TaskRunner website and phone app"></a>
-      <br><b><a href="https://www.task-runner.nl">TaskRunner</a></b> · Web, iOS
-      <br>A task marketplace for the Netherlands. The customer's money is held until the job is done.
-    </td>
-    <td width="50%" valign="top">
       <a href="https://satel-electronics.com"><img src="images/satel.jpg" alt="The SATEL Electronics website, with a circuit board split into its layers"></a>
       <br><b><a href="https://satel-electronics.com">SATEL Electronics</a></b> · Web
       <br>A client website. One circuit board comes apart and back together as you scroll.
+    </td>
+    <td width="50%" valign="top">
+      <a href="https://www.task-runner.nl"><img src="images/taskrunner.jpg" alt="The TaskRunner website and phone app"></a>
+      <br><b><a href="https://www.task-runner.nl">TaskRunner</a></b> · Web, iOS
+      <br>A task marketplace for the Netherlands. The customer's money is held until the job is done.
     </td>
   </tr>
   <tr>
